@@ -1,0 +1,17 @@
+bin/
+obj/
+/publish/
+/docs/
+__pycache__/
+*.pyc
+/runs/
+/results-*/
+.env
+.env.*
+!.env.example
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store

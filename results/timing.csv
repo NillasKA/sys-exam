@@ -1,0 +1,7 @@
+repetition,batch,start_unix_ms,p95_abs_offset_ms,max_abs_offset_ms
+1,steady-1,1797435551819,16,42
+1,recovery-1,1797435584373,12,26
+2,steady-2,1797435629919,17,43
+2,recovery-2,1797435662493,12,18
+3,steady-3,1797435708002,16,46
+3,recovery-3,1797435740596,13,15

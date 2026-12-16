@@ -1,0 +1,6 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+# Preserve the exact recorded bytes, including the CSV line endings.
+/results/*.csv -text
+/results/*.json -text

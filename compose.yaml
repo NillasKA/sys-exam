@@ -1,0 +1,29 @@
+name: checkout-resilience-lab
+
+services:
+  recommendations:
+    image: mcr.microsoft.com/dotnet/sdk:10.0
+    working_dir: /app
+    command: dotnet Recommendations.Api.dll
+    volumes:
+      - ./publish/recommendations:/app:ro,z
+    ports:
+      - "127.0.0.1::8080"
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      Logging__LogLevel__Default: Warning
+      DOTNET_EnableDiagnostics: "0"
+
+  checkout:
+    image: mcr.microsoft.com/dotnet/sdk:10.0
+    working_dir: /app
+    command: dotnet Checkout.Api.dll
+    volumes:
+      - ./publish/checkout:/app:ro,z
+    ports:
+      - "127.0.0.1::8080"
+    environment:
+      ASPNETCORE_URLS: http://+:8080
+      Logging__LogLevel__Default: Warning
+      DOTNET_EnableDiagnostics: "0"
+      RecommendationsUrl: http://recommendations:8080/

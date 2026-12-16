@@ -1,0 +1,13 @@
+repetition,strategy,outage_calls,first_good_call_ms,restored_response_ms,missed_after_repair
+1,baseline,200,11,62,0
+1,simple,600,11,62,0
+1,bounded,596,11,62,0
+1,breaker,27,1813,1864,18
+2,baseline,200,11,62,0
+2,simple,600,11,62,0
+2,bounded,596,11,62,0
+2,breaker,27,1712,1763,17
+3,baseline,200,11,62,0
+3,simple,600,11,62,0
+3,bounded,596,11,62,0
+3,breaker,27,1811,1862,18
